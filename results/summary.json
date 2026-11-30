@@ -1,0 +1,835 @@
+{
+  "battery": {
+    "capacity_mwh": 4.0,
+    "power_mw": 1.0,
+    "roundtrip": 0.9,
+    "wear_per_export_mwh": 10.0,
+    "step_mwh": 0.05
+  },
+  "excluded_calendar_days": [
+    {
+      "date": "2024-11-03",
+      "hour_counts_da_rt": {
+        "N.Y.C.": [
+          25,
+          25
+        ],
+        "CAPITL": [
+          25,
+          25
+        ]
+      }
+    },
+    {
+      "date": "2025-03-09",
+      "hour_counts_da_rt": {
+        "N.Y.C.": [
+          23,
+          23
+        ],
+        "CAPITL": [
+          23,
+          23
+        ]
+      }
+    },
+    {
+      "date": "2025-11-02",
+      "hour_counts_da_rt": {
+        "N.Y.C.": [
+          25,
+          25
+        ],
+        "CAPITL": [
+          25,
+          25
+        ]
+      }
+    },
+    {
+      "date": "2026-03-08",
+      "hour_counts_da_rt": {
+        "N.Y.C.": [
+          23,
+          23
+        ],
+        "CAPITL": [
+          23,
+          23
+        ]
+      }
+    }
+  ],
+  "zones": {
+    "N.Y.C.": {
+      "2025": {
+        "fixed clock": {
+          "days": 363,
+          "net": 44091.91854221169,
+          "average_day": 121.46534033667133,
+          "loss_days": 91,
+          "worst_day": -254.684941219588,
+          "worst_5pct_mean": -115.1894755641927,
+          "max_drawdown": 276.1579133293126,
+          "export_mwh": 1239.7393338924114
+        },
+        "day-ahead signal": {
+          "days": 363,
+          "net": 58553.628660006434,
+          "average_day": 161.30476214877805,
+          "loss_days": 68,
+          "worst_day": -215.9879386735969,
+          "worst_5pct_mean": -74.4426152906861,
+          "max_drawdown": 215.98793867359927,
+          "export_mwh": 1530.985106393919
+        },
+        "risk-adjusted signal": {
+          "days": 363,
+          "net": 56496.093385578046,
+          "average_day": 155.63662089690922,
+          "loss_days": 41,
+          "worst_day": -128.33840360655023,
+          "worst_5pct_mean": -45.775478147645345,
+          "max_drawdown": 144.3667241548801,
+          "export_mwh": 991.3740464627869
+        },
+        "hindsight": {
+          "days": 363,
+          "net": 84302.93103541233,
+          "average_day": 232.2394794363976,
+          "loss_days": 0,
+          "worst_day": 0.0,
+          "worst_5pct_mean": 3.793726256420785,
+          "max_drawdown": 0.0,
+          "export_mwh": 1558.307185377774
+        },
+        "day-ahead signal minus fixed clock": {
+          "avg_daily_delta": 39.83942181210672,
+          "paired_block_95pct": [
+            22.384403355881826,
+            62.212071745634645
+          ]
+        },
+        "risk-adjusted signal minus day-ahead signal": {
+          "avg_daily_delta": -5.668141251868856,
+          "paired_block_95pct": [
+            -11.222189126498565,
+            -0.22299352649561807
+          ]
+        },
+        "hindsight minus day-ahead signal": {
+          "avg_daily_delta": 70.93471728761956,
+          "paired_block_95pct": [
+            55.363087038631,
+            90.09847074610408
+          ]
+        }
+      },
+      "2026 H1": {
+        "fixed clock": {
+          "days": 180,
+          "net": 13106.404134605036,
+          "average_day": 72.81335630336132,
+          "loss_days": 67,
+          "worst_day": -197.64393489935392,
+          "worst_5pct_mean": -110.79735483485156,
+          "max_drawdown": 286.7992938835451,
+          "export_mwh": 614.7467771367329
+        },
+        "day-ahead signal": {
+          "days": 180,
+          "net": 23921.5632831681,
+          "average_day": 132.89757379537832,
+          "loss_days": 35,
+          "worst_day": -327.44020121186935,
+          "worst_5pct_mean": -95.2861311007268,
+          "max_drawdown": 327.44020121186895,
+          "export_mwh": 813.9702697273408
+        },
+        "risk-adjusted signal": {
+          "days": 180,
+          "net": 20727.06538673878,
+          "average_day": 115.1503632596599,
+          "loss_days": 16,
+          "worst_day": -183.30105563926654,
+          "worst_5pct_mean": -50.615199554074685,
+          "max_drawdown": 183.30105563926645,
+          "export_mwh": 464.6176452202391
+        },
+        "hindsight": {
+          "days": 180,
+          "net": 41000.29981547005,
+          "average_day": 227.77944341927804,
+          "loss_days": 0,
+          "worst_day": 0.0,
+          "worst_5pct_mean": 1.7439082885367418,
+          "max_drawdown": 0.0,
+          "export_mwh": 782.6637208916738
+        },
+        "day-ahead signal minus fixed clock": {
+          "avg_daily_delta": 60.08421749201704,
+          "paired_block_95pct": [
+            35.01516186104749,
+            90.65414121171486
+          ]
+        },
+        "risk-adjusted signal minus day-ahead signal": {
+          "avg_daily_delta": -17.74721053571846,
+          "paired_block_95pct": [
+            -29.731467106877925,
+            -7.390831002257409
+          ]
+        },
+        "hindsight minus day-ahead signal": {
+          "avg_daily_delta": 94.88186962389968,
+          "paired_block_95pct": [
+            55.71281358565339,
+            150.0098771701063
+          ]
+        }
+      }
+    },
+    "CAPITL": {
+      "2025": {
+        "fixed clock": {
+          "days": 363,
+          "net": 31928.928718619798,
+          "average_day": 87.95848131851184,
+          "loss_days": 108,
+          "worst_day": -494.96365221663,
+          "worst_5pct_mean": -200.512553469859,
+          "max_drawdown": 860.9372081055772,
+          "export_mwh": 1239.7393338924114
+        },
+        "day-ahead signal": {
+          "days": 363,
+          "net": 47290.430106856555,
+          "average_day": 130.27666696103734,
+          "loss_days": 63,
+          "worst_day": -523.3310220810536,
+          "worst_5pct_mean": -132.0348593117154,
+          "max_drawdown": 1036.1455735754498,
+          "export_mwh": 1610.5322009354547
+        },
+        "risk-adjusted signal": {
+          "days": 363,
+          "net": 42195.51406908878,
+          "average_day": 116.24108558977625,
+          "loss_days": 43,
+          "worst_day": -430.3151545293288,
+          "worst_5pct_mean": -94.1569809932521,
+          "max_drawdown": 909.0033014938599,
+          "export_mwh": 995.7854237987218
+        },
+        "hindsight": {
+          "days": 363,
+          "net": 75249.0155004277,
+          "average_day": 207.2975633620598,
+          "loss_days": 0,
+          "worst_day": 0.0,
+          "worst_5pct_mean": 3.4896233286956986,
+          "max_drawdown": 0.0,
+          "export_mwh": 1582.7357803025748
+        },
+        "day-ahead signal minus fixed clock": {
+          "avg_daily_delta": 42.31818564252551,
+          "paired_block_95pct": [
+            28.25598666295121,
+            58.97282704941973
+          ]
+        },
+        "risk-adjusted signal minus day-ahead signal": {
+          "avg_daily_delta": -14.035581371261115,
+          "paired_block_95pct": [
+            -22.848603240702083,
+            -6.85147587181188
+          ]
+        },
+        "hindsight minus day-ahead signal": {
+          "avg_daily_delta": 77.02089640102245,
+          "paired_block_95pct": [
+            52.86866682668961,
+            106.48124876866751
+          ]
+        }
+      },
+      "2026 H1": {
+        "fixed clock": {
+          "days": 180,
+          "net": 10753.595083800865,
+          "average_day": 59.742194910004805,
+          "loss_days": 73,
+          "worst_day": -199.20973668278629,
+          "worst_5pct_mean": -117.68801056098613,
+          "max_drawdown": 301.6049197745705,
+          "export_mwh": 614.7467771367329
+        },
+        "day-ahead signal": {
+          "days": 180,
+          "net": 21922.396170289285,
+          "average_day": 121.79108983494046,
+          "loss_days": 38,
+          "worst_day": -351.05777732609226,
+          "worst_5pct_mean": -116.21207016773022,
+          "max_drawdown": 388.62784952325455,
+          "export_mwh": 809.748629051016
+        },
+        "risk-adjusted signal": {
+          "days": 180,
+          "net": 18570.97472486746,
+          "average_day": 103.17208180481923,
+          "loss_days": 17,
+          "worst_day": -388.7034279593327,
+          "worst_5pct_mean": -85.96354916431869,
+          "max_drawdown": 388.70342795933266,
+          "export_mwh": 440.8531286040738
+        },
+        "hindsight": {
+          "days": 180,
+          "net": 39364.650960695566,
+          "average_day": 218.6925053371976,
+          "loss_days": 0,
+          "worst_day": 0.0,
+          "worst_5pct_mean": 1.4906801207941478,
+          "max_drawdown": 0.0,
+          "export_mwh": 765.4925531969595
+        },
+        "day-ahead signal minus fixed clock": {
+          "avg_daily_delta": 62.04889492493569,
+          "paired_block_95pct": [
+            35.780169890354166,
+            92.72423215294309
+          ]
+        },
+        "risk-adjusted signal minus day-ahead signal": {
+          "avg_daily_delta": -18.619008030121254,
+          "paired_block_95pct": [
+            -31.544122360135404,
+            -6.91972767195791
+          ]
+        },
+        "hindsight minus day-ahead signal": {
+          "avg_daily_delta": 96.90141550225708,
+          "paired_block_95pct": [
+            53.01358532254867,
+            157.73338543332076
+          ]
+        }
+      }
+    }
+  },
+  "nyc_sensitivity": {
+    "eff=0.80,wear=10,step=0.05": {
+      "2025": {
+        "fixed clock": {
+          "days": 363,
+          "net": 33807.13657217387,
+          "average_day": 93.13260763684262,
+          "loss_days": 141,
+          "worst_day": -274.0074345526276,
+          "worst_5pct_mean": -146.19948504769286,
+          "max_drawdown": 587.5962909987702,
+          "export_mwh": 1103.9020391320962
+        },
+        "day-ahead signal": {
+          "days": 363,
+          "net": 46567.00636911196,
+          "average_day": 128.2837641022368,
+          "loss_days": 110,
+          "worst_day": -234.68014178475465,
+          "worst_5pct_mean": -98.28264313250394,
+          "max_drawdown": 364.87553518487675,
+          "export_mwh": 1215.7948807261857
+        },
+        "risk-adjusted signal": {
+          "days": 363,
+          "net": 45310.361433325226,
+          "average_day": 124.82193232320999,
+          "loss_days": 62,
+          "worst_day": -182.61005663010462,
+          "worst_5pct_mean": -60.81854223810373,
+          "max_drawdown": 273.51471697378565,
+          "export_mwh": 692.2866458339349
+        },
+        "hindsight": {
+          "days": 363,
+          "net": 71959.04825751888,
+          "average_day": 198.23429272043768,
+          "loss_days": 0,
+          "worst_day": 0.0,
+          "worst_5pct_mean": 0.4724282041409737,
+          "max_drawdown": 0.0,
+          "export_mwh": 1227.7802050855846
+        },
+        "day-ahead signal minus fixed clock": {
+          "avg_daily_delta": 35.15115646539418,
+          "paired_block_95pct": [
+            19.066606670595505,
+            55.58830272951152
+          ]
+        },
+        "risk-adjusted signal minus day-ahead signal": {
+          "avg_daily_delta": -3.4618317790268165,
+          "paired_block_95pct": [
+            -9.560935984227338,
+            2.83385886030207
+          ]
+        },
+        "hindsight minus day-ahead signal": {
+          "avg_daily_delta": 69.95052861820086,
+          "paired_block_95pct": [
+            55.09917215328345,
+            87.48321369251843
+          ]
+        }
+      },
+      "2026 H1": {
+        "fixed clock": {
+          "days": 180,
+          "net": 7134.408886726923,
+          "average_day": 39.63560492626068,
+          "loss_days": 93,
+          "worst_day": -228.78027642612133,
+          "worst_5pct_mean": -144.68410766373069,
+          "max_drawdown": 515.5205528630258,
+          "export_mwh": 547.3894408919485
+        },
+        "day-ahead signal": {
+          "days": 180,
+          "net": 15856.254642868222,
+          "average_day": 88.09030357149013,
+          "loss_days": 54,
+          "worst_day": -467.95010729949894,
+          "worst_5pct_mean": -133.03585812934003,
+          "max_drawdown": 467.950107299499,
+          "export_mwh": 646.0000386996893
+        },
+        "risk-adjusted signal": {
+          "days": 180,
+          "net": 13607.385399804045,
+          "average_day": 75.59658555446691,
+          "loss_days": 21,
+          "worst_day": -397.9737015844295,
+          "worst_5pct_mean": -77.76690381647832,
+          "max_drawdown": 397.97370158442936,
+          "export_mwh": 320.1154916588699
+        },
+        "hindsight": {
+          "days": 180,
+          "net": 33627.20700203179,
+          "average_day": 186.8178166779544,
+          "loss_days": 0,
+          "worst_day": 0.0,
+          "worst_5pct_mean": 0.14590343553186103,
+          "max_drawdown": 0.0,
+          "export_mwh": 594.6151965767441
+        },
+        "day-ahead signal minus fixed clock": {
+          "avg_daily_delta": 48.454698645229456,
+          "paired_block_95pct": [
+            30.402748800529135,
+            70.32983264121684
+          ]
+        },
+        "risk-adjusted signal minus day-ahead signal": {
+          "avg_daily_delta": -12.493718017023207,
+          "paired_block_95pct": [
+            -24.417021614851155,
+            -2.003540759231565
+          ]
+        },
+        "hindsight minus day-ahead signal": {
+          "avg_daily_delta": 98.72751310646427,
+          "paired_block_95pct": [
+            55.60947043095902,
+            161.4747725110898
+          ]
+        }
+      }
+    },
+    "eff=0.90,wear=0,step=0.05": {
+      "2025": {
+        "fixed clock": {
+          "days": 363,
+          "net": 56489.311881135814,
+          "average_day": 155.61793906648984,
+          "loss_days": 32,
+          "worst_day": -220.53234248976952,
+          "worst_5pct_mean": -81.03687683437421,
+          "max_drawdown": 220.53234248977242,
+          "export_mwh": 1239.7393338924114
+        },
+        "day-ahead signal": {
+          "days": 363,
+          "net": 74794.70398162509,
+          "average_day": 206.04601647830603,
+          "loss_days": 23,
+          "worst_day": -152.62216621451526,
+          "worst_5pct_mean": -49.05738421691234,
+          "max_drawdown": 152.62216621451444,
+          "export_mwh": 1921.7477568609256
+        },
+        "risk-adjusted signal": {
+          "days": 363,
+          "net": 72344.8266044477,
+          "average_day": 199.29704298745924,
+          "loss_days": 14,
+          "worst_day": -149.95958112928113,
+          "worst_5pct_mean": -35.03492412770538,
+          "max_drawdown": 149.95958112928201,
+          "export_mwh": 1480.894628256852
+        },
+        "hindsight": {
+          "days": 363,
+          "net": 102487.97259296002,
+          "average_day": 282.3360126527824,
+          "loss_days": 0,
+          "worst_day": 1.7661320732040267,
+          "worst_5pct_mean": 35.810378410317405,
+          "max_drawdown": 0.0,
+          "export_mwh": 2133.731039810313
+        },
+        "day-ahead signal minus fixed clock": {
+          "avg_daily_delta": 50.42807741181621,
+          "paired_block_95pct": [
+            33.582104602009046,
+            72.22196154564399
+          ]
+        },
+        "risk-adjusted signal minus day-ahead signal": {
+          "avg_daily_delta": -6.748973490846829,
+          "paired_block_95pct": [
+            -13.301331576877322,
+            -0.3660604706112941
+          ]
+        },
+        "hindsight minus day-ahead signal": {
+          "avg_daily_delta": 76.28999617447641,
+          "paired_block_95pct": [
+            58.84306967897725,
+            98.09877255258104
+          ]
+        }
+      },
+      "2026 H1": {
+        "fixed clock": {
+          "days": 180,
+          "net": 19253.871905972366,
+          "average_day": 106.96595503317981,
+          "loss_days": 30,
+          "worst_day": -163.49133616953543,
+          "worst_5pct_mean": -76.64475610503308,
+          "max_drawdown": 218.49409642390833,
+          "export_mwh": 614.7467771367329
+        },
+        "day-ahead signal": {
+          "days": 180,
+          "net": 32757.90204577341,
+          "average_day": 181.98834469874117,
+          "loss_days": 10,
+          "worst_day": -289.71233135946454,
+          "worst_5pct_mean": -55.8465320630123,
+          "max_drawdown": 289.71233135946477,
+          "export_mwh": 1011.8181715357755
+        },
+        "risk-adjusted signal": {
+          "days": 180,
+          "net": 30101.778073549933,
+          "average_day": 167.23210040861073,
+          "loss_days": 12,
+          "worst_day": -235.3059766717996,
+          "worst_5pct_mean": -47.0144896645332,
+          "max_drawdown": 235.30597667179973,
+          "export_mwh": 716.4930608526505
+        },
+        "hindsight": {
+          "days": 180,
+          "net": 50208.29743485563,
+          "average_day": 278.93498574919795,
+          "loss_days": 0,
+          "worst_day": 8.956835244660907,
+          "worst_5pct_mean": 28.03715780386496,
+          "max_drawdown": 0.0,
+          "export_mwh": 1099.4290741107404
+        },
+        "day-ahead signal minus fixed clock": {
+          "avg_daily_delta": 75.02238966556138,
+          "paired_block_95pct": [
+            47.72441177593111,
+            108.28654470065429
+          ]
+        },
+        "risk-adjusted signal minus day-ahead signal": {
+          "avg_daily_delta": -14.756244290130423,
+          "paired_block_95pct": [
+            -23.696027750398393,
+            -5.816514830145563
+          ]
+        },
+        "hindsight minus day-ahead signal": {
+          "avg_daily_delta": 96.94664105045678,
+          "paired_block_95pct": [
+            56.51773340939722,
+            154.8028221680833
+          ]
+        }
+      }
+    },
+    "eff=0.90,wear=25,step=0.05": {
+      "2025": {
+        "fixed clock": {
+          "days": 363,
+          "net": 25495.828533825523,
+          "average_day": 70.23644224194359,
+          "loss_days": 216,
+          "worst_day": -305.91383931431574,
+          "worst_5pct_mean": -166.41837365892044,
+          "max_drawdown": 3111.921708821745,
+          "export_mwh": 1239.7393338924114
+        },
+        "day-ahead signal": {
+          "days": 363,
+          "net": 40897.47735596174,
+          "average_day": 112.66522687592766,
+          "loss_days": 124,
+          "worst_day": -199.82169011465646,
+          "worst_5pct_mean": -109.17038517011713,
+          "max_drawdown": 465.75132176143234,
+          "export_mwh": 883.4138871446385
+        },
+        "risk-adjusted signal": {
+          "days": 363,
+          "net": 39570.04252856696,
+          "average_day": 109.0083816213966,
+          "loss_days": 54,
+          "worst_day": -175.2180631213654,
+          "worst_5pct_mean": -64.56574032614915,
+          "max_drawdown": 277.9444420934242,
+          "export_mwh": 433.5482672090848
+        },
+        "hindsight": {
+          "days": 363,
+          "net": 65818.66248548127,
+          "average_day": 181.3186294365875,
+          "loss_days": 0,
+          "worst_day": 0.0,
+          "worst_5pct_mean": 0.0,
+          "max_drawdown": 0.0,
+          "export_mwh": 959.261116823777
+        },
+        "day-ahead signal minus fixed clock": {
+          "avg_daily_delta": 42.42878463398409,
+          "paired_block_95pct": [
+            25.083470780397697,
+            63.92957630791613
+          ]
+        },
+        "risk-adjusted signal minus day-ahead signal": {
+          "avg_daily_delta": -3.6568452545310866,
+          "paired_block_95pct": [
+            -9.113558073959203,
+            1.9544074425650884
+          ]
+        },
+        "hindsight minus day-ahead signal": {
+          "avg_daily_delta": 68.65340256065983,
+          "paired_block_95pct": [
+            53.22821368409268,
+            86.68895559405293
+          ]
+        }
+      },
+      "2026 H1": {
+        "fixed clock": {
+          "days": 180,
+          "net": 3885.202477554042,
+          "average_day": 21.584458208633567,
+          "loss_days": 112,
+          "worst_day": -248.87283299408168,
+          "worst_5pct_mean": -162.0262529295793,
+          "max_drawdown": 1322.3174715712184,
+          "export_mwh": 614.7467771367329
+        },
+        "day-ahead signal": {
+          "days": 180,
+          "net": 14489.548438606616,
+          "average_day": 80.4974913255923,
+          "loss_days": 59,
+          "worst_day": -290.13987129911925,
+          "worst_5pct_mean": -101.73546169903616,
+          "max_drawdown": 361.0349741624341,
+          "export_mwh": 468.3649442475387
+        },
+        "risk-adjusted signal": {
+          "days": 180,
+          "net": 10731.722294385641,
+          "average_day": 59.62067941325356,
+          "loss_days": 16,
+          "worst_day": -253.02927804597928,
+          "worst_5pct_mean": -56.74111113272521,
+          "max_drawdown": 253.02927804597948,
+          "export_mwh": 221.28037927028234
+        },
+        "hindsight": {
+          "days": 180,
+          "net": 31899.25996608896,
+          "average_day": 177.21811092271645,
+          "loss_days": 0,
+          "worst_day": 0.0,
+          "worst_5pct_mean": 0.0,
+          "max_drawdown": 0.0,
+          "export_mwh": 464.47534272553156
+        },
+        "day-ahead signal minus fixed clock": {
+          "avg_daily_delta": 58.913033116958744,
+          "paired_block_95pct": [
+            40.116224927381424,
+            82.77792797306773
+          ]
+        },
+        "risk-adjusted signal minus day-ahead signal": {
+          "avg_daily_delta": -20.876811912338745,
+          "paired_block_95pct": [
+            -36.14555087054602,
+            -7.235758132344999
+          ]
+        },
+        "hindsight minus day-ahead signal": {
+          "avg_daily_delta": 96.72061959712414,
+          "paired_block_95pct": [
+            55.69516722717952,
+            153.78745909793062
+          ]
+        }
+      }
+    },
+    "eff=0.90,wear=10,step=0.1": {
+      "2025": {
+        "fixed clock": {
+          "days": 363,
+          "net": 43078.06165026841,
+          "average_day": 118.67234614399013,
+          "loss_days": 90,
+          "worst_day": -256.6833425869314,
+          "worst_5pct_mean": -115.84381738634805,
+          "max_drawdown": 277.85226169963425,
+          "export_mwh": 1239.7393338924112
+        },
+        "day-ahead signal": {
+          "days": 363,
+          "net": 57758.019786580466,
+          "average_day": 159.11300216688832,
+          "loss_days": 69,
+          "worst_day": -214.03033068806968,
+          "worst_5pct_mean": -75.18316246621436,
+          "max_drawdown": 214.0303306880669,
+          "export_mwh": 1517.2291985721868
+        },
+        "risk-adjusted signal": {
+          "days": 363,
+          "net": 55322.06892210456,
+          "average_day": 152.40239372480596,
+          "loss_days": 41,
+          "worst_day": -125.89027365130322,
+          "worst_5pct_mean": -44.6528751261411,
+          "max_drawdown": 142.26349328310243,
+          "export_mwh": 976.9540603324191
+        },
+        "hindsight": {
+          "days": 363,
+          "net": 82201.77308934522,
+          "average_day": 226.45116553538628,
+          "loss_days": 0,
+          "worst_day": 0.0,
+          "worst_5pct_mean": 3.6814015991460507,
+          "max_drawdown": 0.0,
+          "export_mwh": 1539.1437827571535
+        },
+        "day-ahead signal minus fixed clock": {
+          "avg_daily_delta": 40.440656022898224,
+          "paired_block_95pct": [
+            22.315034889746283,
+            63.55461240680272
+          ]
+        },
+        "risk-adjusted signal minus day-ahead signal": {
+          "avg_daily_delta": -6.710608442082369,
+          "paired_block_95pct": [
+            -11.694698872285842,
+            -1.8054882375735248
+          ]
+        },
+        "hindsight minus day-ahead signal": {
+          "avg_daily_delta": 67.33816336849793,
+          "paired_block_95pct": [
+            52.00969880140598,
+            86.43118560865071
+          ]
+        }
+      },
+      "2026 H1": {
+        "fixed clock": {
+          "days": 180,
+          "net": 13074.155543254406,
+          "average_day": 72.63419746252448,
+          "loss_days": 67,
+          "worst_day": -203.11119674601903,
+          "worst_5pct_mean": -113.72309412603937,
+          "max_drawdown": 293.39548885489035,
+          "export_mwh": 614.7467771367328
+        },
+        "day-ahead signal": {
+          "days": 180,
+          "net": 23536.804901999087,
+          "average_day": 130.76002723332826,
+          "loss_days": 34,
+          "worst_day": -302.2237248080377,
+          "worst_5pct_mean": -91.92619351858869,
+          "max_drawdown": 302.22372480803733,
+          "export_mwh": 804.0090950978105
+        },
+        "risk-adjusted signal": {
+          "days": 180,
+          "net": 20325.106534102066,
+          "average_day": 112.91725852278925,
+          "loss_days": 16,
+          "worst_day": -195.1951724885748,
+          "worst_5pct_mean": -52.06958375461379,
+          "max_drawdown": 195.19517248857483,
+          "export_mwh": 457.0756130007375
+        },
+        "hindsight": {
+          "days": 180,
+          "net": 39914.8524885106,
+          "average_day": 221.74918049172555,
+          "loss_days": 0,
+          "worst_day": 0.0,
+          "worst_5pct_mean": 1.6768270096529863,
+          "max_drawdown": 0.0,
+          "export_mwh": 771.9435996237031
+        },
+        "day-ahead signal minus fixed clock": {
+          "avg_daily_delta": 58.125829770803776,
+          "paired_block_95pct": [
+            33.182623084273345,
+            88.65913722859155
+          ]
+        },
+        "risk-adjusted signal minus day-ahead signal": {
+          "avg_daily_delta": -17.842768710539,
+          "paired_block_95pct": [
+            -29.898212536561076,
+            -7.610453733146444
+          ]
+        },
+        "hindsight minus day-ahead signal": {
+          "avg_daily_delta": 90.9891532583973,
+          "paired_block_95pct": [
+            53.63380583395314,
+            143.87156682779653
+          ]
+        }
+      }
+    }
+  }
+}
